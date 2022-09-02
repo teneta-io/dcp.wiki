@@ -10,6 +10,7 @@
  - Provide computing resources to someone who needs them for a reasonable cost.
 
 ***
+# Decentralized Cloud Providers (DCP)
 Decentralized Cloud Providers (DCP) -  users of the TENETA, which are providing their computer for running Tasks from the networks on it.
 
 Task - an entity that describes the work that should be done on the provider’s side
