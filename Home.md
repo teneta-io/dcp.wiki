@@ -1,0 +1,12 @@
+# Decentilized Cloud Provider
+
+## Mission
+ - Change the cloud industry, and decrease the occupation of the industry by a few corporations to blur the computing power over the entire world.
+ - Change the mining industry from utilizing energy for useless hash computation to providing a useful job service.
+ - Decrease E-Waste over the World by providing opportunities to earn money on balanced computers instead of creating short lifecycle hardware, such as ASIC miners.
+ - Move the entire Internet to "Stage 3" (Web3).
+## Goal
+ - Earn money using computing power in a useful way.
+ - Provide computing resources to someone who needs them for a reasonable cost.
+
+***
