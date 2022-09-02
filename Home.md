@@ -10,7 +10,7 @@
  - Provide computing resources to someone who needs them for a reasonable cost.
 
 ***
-DCP can take a Task from the **Task Broadcasting Bus**.
+Decentralized Cloud Provider (DCP) can take a Task from the **Task Broadcasting Bus**.
 
 **Task Broadcasting Bus** - the shared place for exchanging information about Tasks.
 
