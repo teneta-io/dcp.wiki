@@ -1,4 +1,4 @@
-# Decentilized Cloud Provider
+# Decentralized Cloud Provider
 
 ## Mission
  - Change the cloud industry, and decrease the occupation of the industry by a few corporations to blur the computing power over the entire world.
@@ -11,5 +11,8 @@
 
 ***
 DCP can take a Task from the **Task Broadcasting Bus**.
+
 **Task Broadcasting Bus** - the shared place for exchanging information about Tasks.
 
+The task states described on [Decentralized Cloud Consumer WiKi page](https://github.com/teneta-io/dcc/wiki#task-roadmap)
+***
