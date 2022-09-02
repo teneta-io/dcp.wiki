@@ -23,5 +23,6 @@ The Task states described on [Decentralized Cloud Consumer WiKi page](https://gi
 
 The Task contains Virtual Machine Image, which should be run on the DCP host machine.
 
-Any action from the DCP side should be signed with DCP's Private key and can be verified by DCP's Public Key
+Any action from the DCP side should be signed with DCP's Private key and can be verified by DCP's Public Key.
+
 ***
