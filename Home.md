@@ -15,7 +15,7 @@ Decentralized Cloud Providers (DCP) -  users of the TENETA, which are providing 
 
 Task - an entity that describes the work that should be done on the provider’s side
 
-DCP can take a Task from the **Task Broadcasting Bus**.
+[ DCP](https://github.com/teneta-io/dcp/wiki/Home/_edit#decentralized-cloud-providers-dcp) can take a Task from the **Task Broadcasting Bus**.
 
 **Task Broadcasting Bus** - the shared place for exchanging information about Tasks.
 
