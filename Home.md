@@ -26,10 +26,16 @@ The Task contains Virtual Machine Image, which should be run on the DCP host mac
 Any action from the DCP side should be signed with DCP's Private key and can be verified by DCP's Public Key.
 
 ***
+Decentralized Cloud Provider receives coins for running tasks, that Decentralized Cloud Consumers have posted to the Task Broadcasting Bus
+***
 
 DCP also is listening to an endpoint on the host machine and receiving messages from VMs [healthchecker service](https://github.com/teneta-io/healthchecker/wiki#how-healthchecker-acts) with information about their Public Key.
 
 ***
 
-[DCP](https://github.com/teneta-io/dcp/wiki/Home/_edit#decentralized-cloud-providers-dcp) also can be a candidate to be a [Decentralized Cloud Provider Validator (DCPV)](https://github.com/teneta-io/dcpv/wiki#decentralized-cloud-provider-validator)
+[DCP](https://github.com/teneta-io/dcp/wiki/Home/_edit#decentralized-cloud-providers-dcp) also can be a candidate to be a [Decentralized Cloud Provider Validator (DCPV)](https://github.com/teneta-io/dcpv/wiki#decentralized-cloud-provider-validator).
+
+[DCP](https://github.com/teneta-io/dcp/wiki/Home/_edit#decentralized-cloud-providers-dcp) should successfully pass [DCPV Election Mechanism](https://github.com/teneta-io/dcpv/wiki#dcpv-election-mechanism) to become [DCPV](https://github.com/teneta-io/dcpv/wiki#decentralized-cloud-provider-validator).
+
+***
 
