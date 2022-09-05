@@ -15,7 +15,7 @@ Decentralized Cloud Providers (DCP) -  users of the TENETA, which are providing 
 
 Task - an entity that describes the work that should be done on the provider’s side
 
-[ DCP](https://github.com/teneta-io/dcp/wiki/Home/_edit#decentralized-cloud-providers-dcp) can take a Task from the **Task Broadcasting Bus**.
+[DCP](https://github.com/teneta-io/dcp/wiki/Home/_edit#decentralized-cloud-providers-dcp) can take a Task from the **Task Broadcasting Bus**.
 
 **Task Broadcasting Bus** - the shared place for exchanging information about Tasks.
 
@@ -26,3 +26,10 @@ The Task contains Virtual Machine Image, which should be run on the DCP host mac
 Any action from the DCP side should be signed with DCP's Private key and can be verified by DCP's Public Key.
 
 ***
+
+DCP also is listening to an endpoint on the host machine and receiving messages from VMs [healthchecker service](https://github.com/teneta-io/healthchecker/wiki#how-healthchecker-acts) with information about their Public Key.
+
+***
+
+[DCP](https://github.com/teneta-io/dcp/wiki/Home/_edit#decentralized-cloud-providers-dcp) also can be a candidate to be a [Decentralized Cloud Provider Validator (DCPV)](https://github.com/teneta-io/dcpv/wiki#decentralized-cloud-provider-validator)
+
