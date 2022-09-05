@@ -17,7 +17,7 @@ Task - an entity that describes the work that should be done on the provider’s
 
 [DCP](https://github.com/teneta-io/dcp/wiki/Home/_edit#decentralized-cloud-providers-dcp) can take a Task from the **Task Broadcasting Bus**.
 
-**Task Broadcasting Bus** - the shared place for exchanging information about Tasks.
+### **Task Broadcasting Bus** - the shared place for exchanging information about Tasks.
 
 The Task states described on [Decentralized Cloud Consumer WiKi page](https://github.com/teneta-io/dcc/wiki#task-roadmap)
 
