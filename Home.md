@@ -26,7 +26,7 @@ The Task contains Virtual Machine Image, which should be run on the DCP host mac
 Any action from the DCP side should be signed with DCP's Private key and can be verified by DCP's Public Key.
 
 ***
-Decentralized Cloud Provider receives coins for running tasks, that Decentralized Cloud Consumers have posted to the Task Broadcasting Bus. An award came to the DCPV wallet from the DCC wallet each time just after the Validation process is done. All wallet transactions are performing by DCPV.
+Decentralized Cloud Provider receives coins for running tasks, that Decentralized Cloud Consumers have posted to the Task Broadcasting Bus. An award came to the DCPV wallet from the DCC wallet each time just after the Validation process is done. All wallet transactions are performed by DCPV.
 ***
 
 DCP also is listening to an endpoint on the host machine and receiving messages from VMs [healthchecker service](https://github.com/teneta-io/healthchecker/wiki#how-healthchecker-acts) with information about their Public Key.
